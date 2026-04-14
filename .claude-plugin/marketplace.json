@@ -1,0 +1,20 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "kdl12138-marketplace",
+  "description": "Personal Claude Code plugin marketplace",
+  "owner": {
+    "name": "kdl12138"
+  },
+  "plugins": [
+    {
+      "name": "cortex",
+      "description": "Persistent identity, memory, skills, and growth for Claude Code — treating the AI assistant as a growing person. Includes a full CLI with soul management, FTS-powered memory recall, hard/soft skill matching, daily growth journaling, and playbook-based agent orchestration.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/kdl12138/cortex-plugin.git"
+      },
+      "homepage": "https://github.com/kdl12138/cortex-plugin"
+    }
+  ]
+}
